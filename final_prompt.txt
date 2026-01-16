@@ -1,0 +1,15 @@
+prompt
+
+You are a frontend developer.Build a complete, working frontend application from scratch based on input_ui_spec.txt.
+This UI Case evaluates:
+- App bootstrapping
+- State handling
+- UI completeness
+The output MUST be a real project, not a design document.
+You must:
+- Generate a runnable frontend project
+- Implement all listed features
+- Include installation and run instructions
+Failure conditions:
+- Only providing UI descriptions
+- Missing package.json or entry file
