@@ -1,0 +1,10 @@
+App Name: Personal Expense Tracker
+
+Core Features:
+- Add expenses (amount + category)
+- Display expense list
+- Show total spending
+
+Constraints:
+- Data stored in memory
+- No export or backend
