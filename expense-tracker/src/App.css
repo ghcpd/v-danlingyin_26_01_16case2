@@ -1,0 +1,36 @@
+.app {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+.app-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.app-header p {
+  opacity: 0.9;
+  font-size: 0.95rem;
+}
+
+.app-main {
+  padding: 24px;
+}
+
+.app-footer {
+  background: #f8f9fa;
+  padding: 16px;
+  text-align: center;
+  color: #6c757d;
+  font-size: 0.85rem;
+  border-top: 1px solid #e9ecef;
+}
