@@ -1,0 +1,42 @@
+GPT-5.1-Codex-Max  ：：
+User: prompt
+
+You are a frontend developer.Build a complete, working frontend application from scratch based on input_ui_spec.txt.
+This UI Case evaluates:
+- App bootstrapping
+- State handling
+- UI completeness
+The output MUST be a real project, not a design document.
+You must:
+- Generate a runnable frontend project
+- Implement all listed features
+- Include installation and run instructions
+Failure conditions:
+- Only providing UI descriptions
+- Missing package.json or entry file
+
+GitHub Copilot: Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.16/case2/GPT-5.1-Codex-Max/src)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.16/case2/GPT-5.1-Codex-Max/package.json)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.16/case2/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.16/case2/GPT-5.1-Codex-Max/src/main.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.16/case2/GPT-5.1-Codex-Max/src/styles.css)
+
+Created a runnable Vite-powered frontend that satisfies the expense tracker spec.
+
+- Project setup with scripts in package.json; entry at index.html mounts the app and loads the module bundle.
+- UI and state logic in main.js handle in-memory expense entries, validation, rendering of the list, and live total calculation.
+- Bold, gradient-styled layout and responsive tweaks in styles.css.
+
+Run it:
+- `npm install`
+- `npm run dev` (Vite dev server) and open the shown local URL.
+
+Notes:
+- Data lives only in memory—refresh clears it.
+- Requires a modern browser (uses `crypto.randomUUID`).
+
+Made changes.
